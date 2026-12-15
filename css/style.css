@@ -245,3 +245,452 @@ a {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* MY SKILLS SECTION */
+
+.skills-section {
+    min-height: 90vh;
+    padding: 100px 8%;
+    background-color: #151515;
+    scroll-margin-top: 75px;
+}
+
+.skills-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-header h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.skills-header p {
+    color: #bbb;
+    font-size: 17px;
+}
+
+/* FILTER BUTTONS */
+
+.skill-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.filter-btn {
+    padding: 12px 25px;
+    background: transparent;
+    color: white;
+    border: 1px solid #548fcd;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #ff4b68;
+    border-color: #ff4b68;
+}
+
+/* SKILL CARDS */
+
+.skills-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: #202020;
+    border: 1px solid #548fcd;
+    border-radius: 10px;
+    padding: 35px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card:nth-child(even) {
+    border-color: #ff4b68;
+}
+
+.skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #ff4b6833;
+}
+
+/* HIDE FILTERED CARDS */
+
+.skill-card.hidden {
+    display: none;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skills-header h2 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-section {
+        padding: 70px 6%;
+    }
+
+}
+
+/* ==============================
+   PROJECTS SECTION
+   ============================== */
+
+.projects-section {
+    padding: 100px 8%;
+    background-color: #191919;
+    color: white;
+    scroll-margin-top: 75px;
+}
+
+.projects-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.projects-header h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.projects-header p {
+    color: #bbb;
+    font-size: 17px;
+}
+
+/* PROJECT SEARCH */
+
+.project-search {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.project-search input {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px 20px;
+    background-color: #252525;
+    color: white;
+    border: 1px solid #548fcd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.project-search input:focus {
+    border-color: #ff4b68;
+    box-shadow: 0 0 15px #ff4b6833;
+}
+
+/* PROJECT FILTERS */
+
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 70px;
+}
+
+.project-filter-btn {
+    padding: 12px 25px;
+    background: transparent;
+    color: white;
+    border: 1px solid #548fcd;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-filter-btn:hover,
+.project-filter-btn.active {
+    background-color: #ff4b68;
+    border-color: #ff4b68;
+}
+
+/* PROJECT CONTAINER */
+
+.projects-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+/* INDIVIDUAL PROJECT */
+
+.project-item {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+/* REVERSE PROJECT POSITION */
+
+.project-item.reverse {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.project-item.reverse .project-image {
+    order: 2;
+}
+
+.project-item.reverse .project-info {
+    order: 1;
+}
+
+/* PROJECT IMAGE */
+
+.project-image {
+    overflow: hidden;
+    border: 2px solid #548fcd;
+    border-radius: 12px;
+    background-color: #252525;
+    aspect-ratio: 16 / 10;
+}
+
+.project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.project-image:hover img {
+    transform: scale(1.06);
+}
+
+/* PROJECT DESCRIPTION */
+
+.project-info h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.project-info p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* TECHNOLOGY LABELS */
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.project-technologies span {
+    padding: 8px 14px;
+    background-color: #252525;
+    color: #83b5ef;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* PROJECT BUTTONS */
+
+.project-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.project-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 2px solid #ff4b68;
+    color: #ff4b68;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a.project-btn:hover {
+    background-color: #ff4b68;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* FILTERED PROJECTS */
+
+.project-item.hidden {
+    display: none;
+}
+
+#noProjects {
+    text-align: center;
+    color: #bbb;
+    padding: 30px;
+}
+
+/* PROJECT RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .projects-section {
+        padding: 70px 6%;
+    }
+
+    .project-item,
+    .project-item.reverse {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .project-item.reverse .project-image {
+        order: 0;
+    }
+
+    .project-item.reverse .project-info {
+        order: 0;
+    }
+
+    .projects-container {
+        gap: 70px;
+    }
+
+    .project-info h3 {
+        font-size: 26px;
+    }
+
+    .projects-header h2 {
+        font-size: 32px;
+    }
+}
+
+/* ==============================
+   UNITY PROJECT IMAGE GALLERY
+   ============================== */
+
+.project-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 0;
+}
+
+/* THUMBNAIL CONTAINER */
+
+.gallery-thumbnails {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 5px 0;
+}
+
+/* INDIVIDUAL THUMBNAIL */
+
+.gallery-thumbnail {
+    flex: 0 0 30%;
+    aspect-ratio: 16 / 10;
+    border: 2px solid #444;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #252525;
+    cursor: pointer;
+    padding: 0;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+/* THUMBNAIL IMAGE */
+
+.gallery-thumbnail img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HOVER EFFECT */
+
+.gallery-thumbnail:hover {
+    opacity: 1;
+    border-color: #548fcd;
+}
+
+/* SELECTED IMAGE */
+
+.gallery-thumbnail.active {
+    opacity: 1;
+    border-color: #ff4b68;
+}
+
+/* MAIN IMAGE ANIMATION */
+
+.gallery-fade {
+    animation: galleryFade 0.4s ease;
+}
+
+@keyframes galleryFade {
+    from {
+        opacity: 0.3;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* RESPONSIVE GALLERY */
+
+@media (max-width: 768px) {
+
+    .gallery-thumbnails {
+        gap: 8px;
+    }
+
+    .gallery-thumbnail {
+        flex-basis: 30%;
+    }
+
+}
+
+
+

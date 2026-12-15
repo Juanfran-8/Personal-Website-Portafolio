@@ -1,119 +1,404 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Francisco | Game Developer</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="./css/style.css" />
 
-    <script src="js/particles.js" defer></script>
-    <script src="js/main.js" defer></script>
-</head>
-<body>
-
+    <script src="./js/particles.js" defer></script>
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
     <!-- WELCOME SCREEN -->
     <header id="home" class="hero">
+      <canvas id="particleCanvas"></canvas>
 
-        <canvas id="particleCanvas"></canvas>
+      <div class="hero-content">
+        <h1>
+          Hello, I'm
+          <span>Francisco.</span>
+        </h1>
 
-        <div class="hero-content">
-            <h1>
-                Hello, I'm
-                <span>Francisco.</span>
-            </h1>
+        <h2 id="typing-text"></h2>
 
-            <h2 id="typing-text"></h2>
-
-            <a href="#about" class="hero-button">
-                View my work ↓
-            </a>
-        </div>
-
+        <a href="#about" class="hero-button"> View my work ↓ </a>
+      </div>
     </header>
 
     <!-- STICKY NAVIGATION -->
     <nav class="navbar">
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#game">Game</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
 
     <main>
+      <!-- ABOUT ME -->
+      <section id="about" class="about-section">
+        <div class="about-container">
+          <div class="about-left">
+            <div class="profile-icon">
+              <svg
+                viewBox="0 0 120 120"
+                role="img"
+                aria-label="Profile placeholder"
+              >
+                <circle
+                  cx="60"
+                  cy="35"
+                  r="25"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
 
-        <!-- ABOUT ME -->
-        <section id="about" class="about-section">
-
-            <div class="about-container">
-
-                <div class="about-left">
-
-                    <div class="profile-icon">
-                        <svg viewBox="0 0 120 120"
-                             role="img"
-                             aria-label="Profile placeholder">
-                            <circle cx="60" cy="35" r="25"
-                                    fill="none"
-                                    stroke="currentColor"
-                                    stroke-width="3"/>
-
-                            <path d="M20 110 Q20 70 60 70
+                <path
+                  d="M20 110 Q20 70 60 70
                                      Q100 70 100 110"
-                                  fill="none"
-                                  stroke="currentColor"
-                                  stroke-width="3"/>
-                        </svg>
-                    </div>
-
-                    <h2>About Me</h2>
-
-                    <p>
-                        Hello! I'm Francisco, a Game
-                        Programming student passionate
-                        about creating interactive
-                        experiences and developing games.
-                    </p>
-
-                    <p>
-                        I enjoy combining creativity
-                        and programming to bring ideas
-                        to life. I'm currently developing
-                        my skills in C#, C++, JavaScript,
-                        and Unity.
-                    </p>
-
-                    <p>
-                        My goal is to become a professional
-                        game developer and continue learning
-                        new technologies.
-                    </p>
-
-                </div>
-
-                <div class="about-right">
-                    <h2>My Technologies</h2>
-
-                    <div class="tech-grid">
-                        <div class="tech-card">C#</div>
-                        <div class="tech-card">Unity</div>
-                        <div class="tech-card">C++</div>
-                        <div class="tech-card">JavaScript</div>
-                        <div class="tech-card">HTML5</div>
-                        <div class="tech-card">CSS3</div>
-                    </div>
-                </div>
-
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                />
+              </svg>
             </div>
 
-        </section>
+            <h2>About Me</h2>
 
+            <p>
+              Hello! I'm Francisco, a Game Programming student passionate about
+              creating interactive experiences and developing games.
+            </p>
+
+            <p>
+              I enjoy combining creativity and programming to bring ideas to
+              life. I'm currently developing my skills in C#, C++, JavaScript,
+              and Unity.
+            </p>
+
+            <p>
+              My goal is to become a professional game developer and continue
+              learning new technologies.
+            </p>
+          </div>
+
+          <div class="about-right">
+            <h2>My Technologies</h2>
+
+            <div class="tech-grid">
+              <div class="tech-card">C#</div>
+              <div class="tech-card">Unity</div>
+              <div class="tech-card">C++</div>
+              <div class="tech-card">JavaScript</div>
+              <div class="tech-card">HTML5</div>
+              <div class="tech-card">CSS3</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="skills-section">
+        <div class="skills-header">
+          <h2>My Skills</h2>
+          <p>
+            Here are some of the technologies, programming concepts and tools I
+            work with.
+          </p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="skill-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+
+          <button class="filter-btn" data-filter="frontend">Front-End</button>
+
+          <button class="filter-btn" data-filter="programming">
+            Programming
+          </button>
+
+          <button class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+
+        <!-- SKILLS CONTAINER -->
+
+        <div class="skills-grid">
+          <!-- FRONT-END -->
+
+          <div class="skill-card" data-category="frontend">
+            <h3>HTML5</h3>
+            <p>Webpage structure</p>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <h3>CSS3</h3>
+            <p>Styling and layouts</p>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <h3>JavaScript</h3>
+            <p>Interactive websites</p>
+          </div>
+
+          <div class="skill-card" data-category="frontend">
+            <h3>Responsive Design</h3>
+            <p>Mobile-friendly layouts</p>
+          </div>
+
+          <!-- PROGRAMMING -->
+
+          <div class="skill-card" data-category="programming">
+            <h3>Variables & Data Types</h3>
+            <p>Storing and managing information</p>
+          </div>
+
+          <div class="skill-card" data-category="programming">
+            <h3>Conditional Statements</h3>
+            <p>Decision-making logic</p>
+          </div>
+
+          <div class="skill-card" data-category="programming">
+            <h3>Loops & Functions</h3>
+            <p>Reusable programming logic</p>
+          </div>
+
+          <div class="skill-card" data-category="programming">
+            <h3>Arrays & Objects</h3>
+            <p>Organizing data</p>
+          </div>
+
+          <div class="skill-card" data-category="programming">
+            <h3>Classes & Inheritance</h3>
+            <p>Object-oriented programming</p>
+          </div>
+
+          <div class="skill-card" data-category="programming">
+            <h3>DOM Manipulation</h3>
+            <p>Interacting with webpage elements</p>
+          </div>
+
+          <!-- TOOLS -->
+
+          <div class="skill-card" data-category="tools">
+            <h3>Visual Studio Code</h3>
+            <p>Code editor</p>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <h3>Browser DevTools</h3>
+            <p>Debugging and testing</p>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <h3>GitHub</h3>
+            <p>Version control and repositories</p>
+          </div>
+
+          <div class="skill-card" data-category="tools">
+            <h3>GitHub Pages</h3>
+            <p>Website deployment</p>
+          </div>
+        </div>
+      </section>
+      <!-- SKILLS -->
+
+      <!-- MY PROJECTS SECTION -->
+
+      <section id="projects" class="projects-section">
+        <div class="projects-header">
+          <h2>My Projects</h2>
+
+          <p>Explore some of my programming and game development projects.</p>
+        </div>
+
+        <!-- PROJECT SEARCH -->
+
+        <div class="project-search">
+          <input
+            type="search"
+            id="projectSearch"
+            placeholder="Search for a project..."
+            aria-label="Search projects"
+          />
+        </div>
+
+        <!-- PROJECT FILTERS -->
+
+        <div class="project-filters">
+          <button class="project-filter-btn active" data-filter="all">
+            All
+          </button>
+
+          <button class="project-filter-btn" data-filter="games">Games</button>
+
+          <button class="project-filter-btn" data-filter="applications">
+            Applications
+          </button>
+
+          <button class="project-filter-btn" data-filter="web">
+            Web Development
+          </button>
+        </div>
+
+        <div class="projects-container">
+          <!-- PROJECT 1 -->
+
+          <article class="project-item" data-category="games">
+            <div class="project-gallery">
+              <!-- MAIN IMAGE -->
+
+              <div class="project-image">
+                <img
+                  id="unityMainImage"
+                  src="images/unity-game/gameplay.png"
+                  alt="Unity Gameplay"
+                />
+              </div>
+
+              <!-- CLICKABLE THUMBNAILS -->
+
+              <div class="gallery-thumbnails">
+                <button type="button" class="gallery-thumbnail active">
+                  <img
+                    src="images/unity-game/gameplay.png"
+                    alt="Unity Gameplay"
+                  />
+                </button>
+
+                <button type="button" class="gallery-thumbnail">
+                  <img
+                    src="images/unity-game/character.png"
+                    alt="Character Design"
+                  />
+                </button>
+
+                <button type="button" class="gallery-thumbnail">
+                  <img
+                    src="images/unity-game/animations.png"
+                    alt="Character Animations"
+                  />
+                </button>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <h3>Unity Game Project</h3>
+
+              <p>
+                A 3D game project developed using Unity. The project explores
+                character movement, animations and interactive gameplay
+                mechanics.
+              </p>
+
+              <div class="project-technologies">
+                <span>Unity</span>
+                <span>C#</span>
+                <span>Animation</span>
+              </div>
+
+              <div class="project-buttons">
+                <span class="project-btn"> Coming Soon </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+
+          <article class="project-item reverse" data-category="games">
+            <div class="project-image">
+              <img
+                src="images/space-station.png"
+                alt="Space Station Escape game"
+              />
+            </div>
+
+            <div class="project-info">
+              <h3>Space Station Escape</h3>
+
+              <p>
+                A maze-based game where the player navigates through a space
+                station, collects supplies and avoids dangerous obstacles.
+              </p>
+
+              <div class="project-technologies">
+                <span>C#</span>
+                <span>Windows Forms</span>
+                <span>OOP</span>
+              </div>
+
+              <div class="project-buttons">
+                <span class="project-btn"> Coming Soon </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+
+          <article class="project-item" data-category="applications">
+            <div class="project-image">
+              <img
+                src="images/employee-management.png"
+                alt="Employee management application"
+              />
+            </div>
+
+            <div class="project-info">
+              <h3>Employee Management System</h3>
+
+              <p>
+                A Java desktop application connected to an Oracle database for
+                managing employee information.
+              </p>
+
+              <div class="project-technologies">
+                <span>Java</span>
+                <span>SQL</span>
+                <span>Oracle</span>
+              </div>
+
+              <div class="project-buttons">
+                <span class="project-btn"> Coming Soon </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+
+          <article class="project-item reverse" data-category="web">
+            <div class="project-image">
+              <img src="images/website.png" alt="Personal portfolio website" />
+            </div>
+
+            <div class="project-info">
+              <h3>Personal Portfolio</h3>
+
+              <p>
+                A responsive personal website featuring an animated particle
+                background, interactive navigation, project filters and modern
+                web design.
+              </p>
+
+              <div class="project-technologies">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-buttons">
+                <a href="#home" class="project-btn"> View Website </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p id="noProjects" hidden>No projects found.</p>
+      </section>
     </main>
-
-</body>
+  </body>
 </html>
