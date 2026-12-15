@@ -12,8 +12,8 @@ html {
 }
 
 body {
-    background: rgb(252, 249, 249);
-    color: rgb(0, 0, 0);
+   background-color: #191919;
+    color: #e8e8e8;
     font-family: Arial, sans-serif;
 }
 
@@ -168,7 +168,8 @@ a {
 .about-left p {
     align-self: stretch;
     line-height: 1.8;
-    color: black;
+    color: #d4d4d4;
+    font-size: 17px;
     margin-bottom: 20px;
 }
 
@@ -690,6 +691,103 @@ a.project-btn:hover {
         flex-basis: 30%;
     }
 
+}
+/* GLOBAL TEXT COLORS */
+
+h1, h2, h3, h4 {
+    color: #f5f5f5;
+}
+
+p {
+    color: #c4c4c4;
+}
+
+.about-section,
+.skills-section,
+.projects-section {
+    color: #e8e8e8;
+}
+
+.about-section strong {
+    color: #83b5ef;
+}
+/* TECHNOLOGY LOGOS */
+
+.tech-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 15px;
+}
+
+.tech-card img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.tech-card h3 {
+    color: #f5f5f5;
+    font-size: 16px;
+    margin: 0;
+}
+
+.tech-card:hover img {
+    transform: scale(1.15);
+}
+
+/* Make the Unity logo visible on a dark background */
+
+.tech-card .unity-logo {
+    filter: brightness(0) invert(1);
+}
+/* GITHUB PROJECT BUTTON */
+
+.project-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.github-icon {
+    width: 22px;
+    height: 22px;
+    filter: brightness(0) invert(1);
+}
+/* PROFILE AVATAR */
+
+.profile-avatar {
+    width: 230px;
+    height: 230px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    border: 3px solid #548fcd;
+    overflow: hidden;
+    box-shadow: 0 0 25px #548fcd44;
+    transition: 0.4s;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.05);
+    border-color: #ff4b68;
+    box-shadow: 0 0 30px #ff4b6855;
+}
+
+@media (max-width: 480px) {
+    .profile-avatar {
+        width: 180px;
+        height: 180px;
+    }
 }
 
 
