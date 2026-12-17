@@ -1,0 +1,232 @@
+
+/* ==============================
+   NEON BEAT GAME
+   ============================== */
+
+.beat-section {
+    max-width: 800px;
+    margin: auto;
+    padding: 50px 20px;
+    text-align: center;
+    color: #e8e8e8;
+}
+
+/* GAME TITLE */
+
+.beat-title {
+    font-size: 48px;
+    letter-spacing: 6px;
+    color: #83b5ef;
+    text-shadow: 0 0 20px #548fcd;
+}
+
+.beat-title span {
+    color: #ff4b68;
+    text-shadow: 0 0 20px #ff4b68;
+}
+
+.beat-subtitle {
+    color: #aaa;
+    margin: 15px 0 30px;
+}
+
+/* STATISTICS */
+
+.beat-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.beat-stat {
+    background: #252525;
+    border: 1px solid #548fcd;
+    border-radius: 8px;
+    padding: 15px 5px;
+}
+
+.beat-stat p {
+    color: #bbb;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.beat-stat h2 {
+    color: #83b5ef;
+    font-size: 26px;
+}
+
+/* GAME BOARD */
+
+#beatBoard {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: linear-gradient(#090b16, #17152b);
+    border: 2px solid #548fcd;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #548fcd44;
+}
+
+/* INDIVIDUAL LANES */
+
+.beat-lane {
+    position: relative;
+    border-right: 1px solid #ffffff22;
+    overflow: hidden;
+    background: repeating-linear-gradient(
+        transparent 0px,
+        transparent 39px,
+        #ffffff08 40px
+    );
+}
+
+/* DIFFERENT LANE COLORS */
+
+.beat-lane:nth-child(1) {
+    --lane-color: #548fcd;
+}
+
+.beat-lane:nth-child(2) {
+    --lane-color: #ff4b68;
+}
+
+.beat-lane:nth-child(3) {
+    --lane-color: #a855f7;
+}
+
+.beat-lane:nth-child(4) {
+    --lane-color: #22c55e;
+}
+
+/* FALLING NOTES */
+
+.beat-note {
+    position: absolute;
+    top: 0;
+    left: 12%;
+    width: 76%;
+    height: 24px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    background: var(--lane-color);
+    box-shadow: 0 0 15px var(--lane-color);
+    pointer-events: none;
+}
+
+/* TARGET BUTTONS */
+
+.beat-target {
+    position: absolute;
+    bottom: 15px;
+    left: 12%;
+    width: 76%;
+    height: 45px;
+    box-sizing: border-box;
+    background: #151515;
+    border: 2px solid var(--lane-color);
+    color: var(--lane-color);
+    border-radius: 6px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 2;
+    touch-action: manipulation;
+}
+
+/* HIT EFFECT */
+
+.beat-target.flash {
+    background: var(--lane-color);
+    color: white;
+    box-shadow: 0 0 25px var(--lane-color);
+}
+
+/* GAME MESSAGE */
+
+#beatMessage {
+    min-height: 30px;
+    margin: 20px 0;
+    color: #83b5ef;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* CONTROL BUTTONS */
+
+.beat-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.beat-controls button {
+    padding: 12px 24px;
+    border: 1px solid #548fcd;
+    border-radius: 6px;
+    background: #202020;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.beat-controls button:hover:not(:disabled) {
+    background: #ff4b68;
+    border-color: #ff4b68;
+}
+
+.beat-controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+/* INSTRUCTIONS */
+
+.beat-instructions {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #202020;
+    border-radius: 10px;
+}
+
+.beat-instructions h2 {
+    margin-bottom: 15px;
+}
+
+.beat-instructions p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+
+    .beat-title {
+        font-size: 32px;
+    }
+
+    .beat-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #beatBoard {
+        height: 340px;
+    }
+
+    .beat-controls {
+        gap: 8px;
+    }
+
+    .beat-controls button {
+        padding: 10px 15px;
+    }
+}

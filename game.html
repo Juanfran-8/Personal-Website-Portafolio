@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Neon Beat | Francisco</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/game.css">
+
+    <script src="js/game.js" defer></script>
+    <script src="js/footer.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="game.html">Game</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="beat-section">
+
+        <!-- GAME TITLE -->
+
+        <h1 class="beat-title">
+            NEON <span>BEAT</span>
+        </h1>
+
+        <p class="beat-subtitle">
+            Feel the rhythm. Hit the notes.
+        </p>
+
+        <!-- GAME STATISTICS -->
+
+        <div class="beat-stats">
+
+            <div class="beat-stat">
+                <p>Score</p>
+                <h2 id="beatScore">0</h2>
+            </div>
+
+            <div class="beat-stat">
+                <p>High Score</p>
+                <h2 id="beatHighScore">0</h2>
+            </div>
+
+            <div class="beat-stat">
+                <p>Time</p>
+                <h2 id="beatTime">30</h2>
+            </div>
+
+            <div class="beat-stat">
+                <p>Combo</p>
+                <h2 id="beatCombo">0</h2>
+            </div>
+
+        </div>
+
+        <!-- GAME AREA -->
+
+        <div id="beatBoard">
+
+            <div class="beat-lane" data-key="d">
+                <button class="beat-target">D</button>
+            </div>
+
+            <div class="beat-lane" data-key="f">
+                <button class="beat-target">F</button>
+            </div>
+
+            <div class="beat-lane" data-key="j">
+                <button class="beat-target">J</button>
+            </div>
+
+            <div class="beat-lane" data-key="k">
+                <button class="beat-target">K</button>
+            </div>
+
+        </div>
+
+        <!-- GAME MESSAGE -->
+
+        <p id="beatMessage">Press Start to play!</p>
+
+        <!-- GAME CONTROLS -->
+
+        <div class="beat-controls">
+
+            <button id="beatStart">Start Game</button>
+
+            <button id="beatPause" disabled>Pause</button>
+
+            <button id="beatRestart">Restart</button>
+
+        </div>
+
+        <!-- INSTRUCTIONS -->
+
+        <div class="beat-instructions">
+
+            <h2>How to Play</h2>
+
+            <p>
+                Press D, F, J or K when a falling note
+                reaches its corresponding target.
+                You can also click the target buttons.
+            </p>
+
+            <p>
+                Perfect hit: 100 points |
+                Good hit: 50 points
+            </p>
+
+            <p>
+                Reach 1,500 points in 30 seconds to win!
+            </p>
+
+        </div>
+
+    </main>
+
+<!-- ==============================
+     FOOTER
+     ============================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- PERSONAL INFORMATION -->
+
+        <div class="footer-about">
+
+            <h2>Francisco<span>.</span></h2>
+
+            <p>Game Programming Student</p>
+
+            <p>
+                Turning ideas into interactive experiences.
+            </p>
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/Juanfran-8"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                        alt="GitHub">
+
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+
+                    <img
+                        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+                        alt="LinkedIn">
+
+                </a>
+
+                <a href="mailto:your-email@example.com"
+                   aria-label="Email">
+
+                    <span>✉</span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html#home">Home</a></li>
+
+                <li><a href="index.html#about">About Me</a></li>
+
+                <li><a href="index.html#skills">Skills</a></li>
+
+                <li><a href="index.html#projects">Projects</a></li>
+
+                <li><a href="game.html">Neon Beat</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- TECHNOLOGIES -->
+
+        <div class="footer-technologies">
+
+            <h3>Built With</h3>
+
+            <div class="footer-tech-icons">
+
+                <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                    alt="HTML5">
+
+                <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                    alt="CSS3">
+
+                <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                    alt="JavaScript">
+
+            </div>
+
+            <p>Made with creativity and code.</p>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM FOOTER -->
+
+    <div class="footer-bottom">
+
+        <div class="footer-copyright">
+
+            <p>
+                &copy; <span id="footerYear">2026</span>
+                Juan Francisco Cardenas.
+                All rights reserved.
+            </p>
+
+            <p>Designed & Developed by Francisco.</p>
+
+        </div>
+
+        <!-- BACK TO TOP -->
+
+        <button id="backToTop"
+                aria-label="Back to top"
+                title="Back to top">
+
+            ↑
+
+        </button>
+
+    </div>
+
+</footer>
+
+
+</body>
+</html>

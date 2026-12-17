@@ -1,0 +1,277 @@
+
+/* ==============================
+   CONTACT SECTION
+   ============================== */
+
+.contact-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 80px 8%;
+}
+
+/* CONTACT HEADER */
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-header h1 {
+    font-size: 48px;
+    color: #f5f5f5;
+    margin-bottom: 20px;
+}
+
+.contact-header h1 span {
+    color: #ff4b68;
+}
+
+.contact-header p {
+    color: #c4c4c4;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* TWO COLUMN LAYOUT */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info h2,
+.contact-form h2 {
+    font-size: 26px;
+    color: #83b5ef;
+    margin-bottom: 25px;
+}
+
+.contact-description {
+    color: #c4c4c4;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* CONTACT ITEMS */
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #202020;
+    border: 1px solid #548fcd;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.contact-item:hover {
+    border-color: #ff4b68;
+    transform: translateX(5px);
+    box-shadow: 0 0 15px #ff4b6822;
+}
+
+.contact-item h3 {
+    font-size: 16px;
+    color: #f5f5f5;
+    margin-bottom: 5px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: #c4c4c4;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-item a:hover {
+    color: #ff4b68;
+}
+
+/* CONTACT ICONS */
+
+.contact-icon {
+    font-size: 28px;
+    width: 35px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.contact-social-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.github-logo {
+    filter: brightness(0) invert(1);
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+    background: #202020;
+    padding: 30px;
+    border: 1px solid #548fcd;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #548fcd15;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    color: #e8e8e8;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* INPUTS AND TEXTAREA */
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    background: #191919;
+    border: 1px solid #548fcd;
+    border-radius: 6px;
+    color: #f5f5f5;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #888;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ff4b68;
+    box-shadow: 0 0 10px #ff4b6833;
+}
+
+/* SUBMIT BUTTON */
+
+.contact-btn {
+    width: 100%;
+    padding: 15px;
+    background: #ff4b68;
+    border: 1px solid #ff4b68;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: transparent;
+    color: #ff4b68;
+    box-shadow: 0 0 15px #ff4b6844;
+}
+
+/* VALIDATION ERRORS */
+
+.form-error {
+    color: #ff4b68;
+    font-size: 13px;
+    min-height: 15px;
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+    border-color: #ff4b68;
+    box-shadow: 0 0 8px #ff4b6833;
+}
+
+.form-group input.valid,
+.form-group textarea.valid {
+    border-color: #22c55e;
+}
+
+/* FORM STATUS */
+
+#formStatus {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#formStatus.success {
+    color: #22c55e;
+}
+
+#formStatus.error {
+    color: #ff4b68;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-section {
+        padding: 60px 5%;
+    }
+
+    .contact-header h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .contact-header h1 {
+        font-size: 30px;
+    }
+
+    .contact-header p {
+        font-size: 15px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-item {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .contact-info h2,
+    .contact-form h2 {
+        font-size: 22px;
+    }
+}

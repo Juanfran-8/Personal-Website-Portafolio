@@ -1,4 +1,3 @@
-
 /* GENERAL */
 
 * {
@@ -12,7 +11,7 @@ html {
 }
 
 body {
-   background-color: #191919;
+    background-color: #191919;
     color: #e8e8e8;
     font-family: Arial, sans-serif;
 }
@@ -147,17 +146,7 @@ a {
     align-items: center;
 }
 
-.profile-icon {
-    width: 210px;
-    height: 210px;
-    color: #ff4b68;
-    margin-bottom: 30px;
-}
 
-.profile-icon svg {
-    width: 100%;
-    height: 100%;
-}
 
 .about-left h2,
 .about-right h2 {
@@ -182,13 +171,16 @@ a {
 }
 
 .tech-card {
-    padding: 35px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 15px;
     text-align: center;
     background: #202020;
     border: 2px solid #548fcd;
     border-radius: 10px;
-    font-size: 19px;
-    font-weight: bold;
     transition: 0.3s;
 }
 
@@ -281,7 +273,10 @@ a {
     margin-bottom: 45px;
 }
 
-.filter-btn {
+/* SHARED FILTER BUTTONS */
+
+.filter-btn,
+.project-filter-btn {
     padding: 12px 25px;
     background: transparent;
     color: white;
@@ -293,7 +288,9 @@ a {
 }
 
 .filter-btn:hover,
-.filter-btn.active {
+.filter-btn.active,
+.project-filter-btn:hover,
+.project-filter-btn.active {
     background: #ff4b68;
     border-color: #ff4b68;
 }
@@ -367,6 +364,26 @@ a {
         padding: 70px 6%;
     }
 
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-socials,
+    .footer-tech-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-about h2 {
+        font-size: 28px;
+    }
+
 }
 
 /* ==============================
@@ -431,22 +448,7 @@ a {
     margin-bottom: 70px;
 }
 
-.project-filter-btn {
-    padding: 12px 25px;
-    background: transparent;
-    color: white;
-    border: 1px solid #548fcd;
-    border-radius: 6px;
-    font-size: 15px;
-    cursor: pointer;
-    transition: 0.3s;
-}
 
-.project-filter-btn:hover,
-.project-filter-btn.active {
-    background-color: #ff4b68;
-    border-color: #ff4b68;
-}
 
 /* PROJECT CONTAINER */
 
@@ -687,14 +689,26 @@ a.project-btn:hover {
         gap: 8px;
     }
 
-    .gallery-thumbnail {
-        flex-basis: 30%;
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
     }
 
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+    .footer {
+        padding: 40px 5% 20px;
+    }
 }
+
 /* GLOBAL TEXT COLORS */
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     color: #f5f5f5;
 }
 
@@ -702,25 +716,13 @@ p {
     color: #c4c4c4;
 }
 
-.about-section,
-.skills-section,
-.projects-section {
-    color: #e8e8e8;
-}
-
 .about-section strong {
     color: #83b5ef;
 }
+
 /* TECHNOLOGY LOGOS */
 
-.tech-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-    padding: 25px 15px;
-}
+
 
 .tech-card img {
     width: 65px;
@@ -730,7 +732,6 @@ p {
 }
 
 .tech-card h3 {
-    color: #f5f5f5;
     font-size: 16px;
     margin: 0;
 }
@@ -744,6 +745,7 @@ p {
 .tech-card .unity-logo {
     filter: brightness(0) invert(1);
 }
+
 /* GITHUB PROJECT BUTTON */
 
 .project-buttons a {
@@ -758,6 +760,7 @@ p {
     height: 22px;
     filter: brightness(0) invert(1);
 }
+
 /* PROFILE AVATAR */
 
 .profile-avatar {
@@ -791,4 +794,185 @@ p {
 }
 
 
+/* ==============================
+   FOOTER
+   ============================== */
 
+.footer {
+    background: #151515;
+    border-top: 2px solid #548fcd;
+    padding: 60px 8% 20px;
+    color: #c4c4c4;
+}
+
+/* FOOTER LAYOUT */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+/* PERSONAL INFORMATION */
+
+.footer-about h2 {
+    font-size: 32px;
+    color: #f5f5f5;
+    margin-bottom: 15px;
+}
+
+.footer-about h2 span {
+    color: #ff4b68;
+}
+
+.footer-about p {
+    font-size: 15px;
+    color: #c4c4c4;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #548fcd;
+    border-radius: 50%;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-socials img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* MAKE GITHUB LOGO WHITE */
+
+.footer-socials img[alt="GitHub"] {
+    filter: brightness(0) invert(1);
+}
+
+.footer-socials span {
+    font-size: 24px;
+}
+
+.footer-socials a:hover {
+    background: #ff4b68;
+    border-color: #ff4b68;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #ff4b6844;
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h3,
+.footer-technologies h3 {
+    color: #83b5ef;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* QUICK LINKS */
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #c4c4c4;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff4b68;
+    padding-left: 5px;
+}
+
+/* TECHNOLOGY ICONS */
+
+.footer-tech-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-tech-icons img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.footer-tech-icons img:hover {
+    transform: translateY(-5px);
+}
+
+.footer-technologies p {
+    font-size: 14px;
+    color: #c4c4c4;
+    line-height: 1.7;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: auto;
+    border-top: 1px solid #383838;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-copyright p {
+    font-size: 13px;
+    color: #999;
+    line-height: 1.8;
+}
+
+/* BACK TO TOP BUTTON */
+
+#backToTop {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    background: transparent;
+    border: 1px solid #548fcd;
+    border-radius: 8px;
+    color: #83b5ef;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#backToTop:hover {
+    background: #ff4b68;
+    border-color: #ff4b68;
+    color: white;
+    transform: translateY(-5px);
+}
